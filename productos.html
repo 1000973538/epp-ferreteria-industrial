@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -8,18 +9,20 @@
     <title>Productos | Boxi EPP</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
 
-    <!-- HEADER -->
-
-    
+    <!-- ENCABEZADO -->
 
     <header class="header">
-<div class="menu-toggle">
-    ☰
-</div>
+
+        <div class="menu-toggle">
+            ☰
+        </div>
 
         <div class="logo">
             <h1>boxi</h1>
@@ -34,11 +37,12 @@
 
     </header>
 
-    <!-- PRODUCTOS -->
+
+    <!-- SECCIÓN DE PRODUCTOS -->
 
     <section class="productos">
 
-        <!-- SIDEBAR -->
+        <!-- MENÚ DE CATEGORÍAS -->
 
         <aside class="sidebar">
 
@@ -92,11 +96,10 @@
 
         </aside>
 
-        <!-- CONTENIDO -->
+
+        <!-- CONTENIDO DEL CATÁLOGO -->
 
         <div class="productos-contenido">
-
-            <!-- TOP -->
 
             <div class="productos-top">
 
@@ -106,427 +109,488 @@
                     type="text"
                     id="buscador"
                     placeholder="Buscar productos..."
-                >
+                    aria-label="Buscar productos">
 
             </div>
 
-            <!-- GRID -->
+
+            <!-- TARJETAS DE PRODUCTOS -->
 
             <div class="productos-grid">
 
-                 <!-- PRODUCTO -->
 
-                <div class="producto-card" data-nombre="pintura" data-categoria="pintura">
-
-    <img src="img/productos/pintura.jpg" alt="Pintura">
-
-    <h3>Pintura industrial</h3>
-
-    <p>Acabados y protección</p>
-
-    <a href="https://wa.me/573103486605" target="_blank" class="btn-contactar">
-        Contactar
-    </a>
-
-</div>
-
-                <!-- PRODUCTO -->
-
-
-                <div class="producto-card" data-nombre="herramientas" data-categoria="herramienta">
-
-    <img src="img/productos/truper_herramienta.jpg" alt="Herramientas">
-
-    <h3>Herramientas manuales</h3>
-
-    <p>Trabajo profesional</p>
-
-    <a href="https://wa.me/573103486605" target="_blank" class="btn-contactar">
-        Contactar
-    </a>
-
-</div>
-
-                <!-- PRODUCTO -->
-
-
-                <div class="producto-card" data-nombre="senalizacion" data-categoria="senalizacion">
-
-    <img src="img/productos/senalizacion.jpg" alt="Señalización">
-
-    <h3>Señalización industrial</h3>
-
-    <p>Seguridad visual</p>
-
-    <a href="https://wa.me/573103486605" target="_blank" class="btn-contactar">
-        Contactar
-    </a>
-
-</div>
-
-                 <!-- PRODUCTO -->
-
-                <div class="producto-card" data-nombre="tornilleria" data-categoria="tornilleria">
-
-    <img src="img/productos/tornilleria.jpg" alt="Tornillería">
-
-    <h3>Tornillería industrial</h3>
-
-    <p>Fijación y montaje</p>
-
-    <a href="https://wa.me/573103486605" target="_blank" class="btn-contactar">
-        Contactar
-    </a>
-
-</div>
-
-                 <!-- PRODUCTO -->
-
-                <div class="producto-card" data-categoria="soldadura">
-
-    <img src="img/productos/caretas.jpg" alt="Careta">
-
-    <h3>Caretas de seguridad</h3>
-
-    <p>Protección facial</p>
-
-    <a href="https://wa.me/573103486605"
-       target="_blank"
-       class="btn-contactar">
-       Contactar
-    </a>
-
-</div>
-
-
-                <!-- PRODUCTO -->
+                <!-- PINTURA -->
 
                 <div class="producto-card"
-                     data-nombre="casco"
-                     data-categoria="epp">
+                     data-nombre="pintura industrial"
+                     data-categoria="pintura">
 
-                    <img src="img/productos/casco.jpg" alt="Casco">
+                    <img src="img/productos/pintura.jpg"
+                         alt="Pintura industrial">
 
-                    <h3>Casco de seguridad</h3>
+                    <h3>Pintura industrial</h3>
 
-<p>Protección industrial</p>
+                    <p>Acabados y protección</p>
 
                     <a href="https://wa.me/573103486605"
-                       target="_blank">
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
                         Contactar
                     </a>
 
                 </div>
 
-                <!-- PRODUCTO -->
+
+                <!-- HERRAMIENTAS MANUALES -->
 
                 <div class="producto-card"
-                     data-nombre="interruptores"
+                     data-nombre="herramientas manuales"
+                     data-categoria="herramienta">
+
+                    <img src="img/productos/truper_herramienta.jpg"
+                         alt="Herramientas manuales">
+
+                    <h3>Herramientas manuales</h3>
+
+                    <p>Trabajo profesional</p>
+
+                    <a href="https://wa.me/573103486605"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
+                        Contactar
+                    </a>
+
+                </div>
+
+
+                <!-- SEÑALIZACIÓN -->
+
+                <div class="producto-card"
+                     data-nombre="senalizacion industrial"
+                     data-categoria="senalizacion">
+
+                    <img src="img/productos/senalizacion.jpg"
+                         alt="Señalización industrial">
+
+                    <h3>Señalización industrial</h3>
+
+                    <p>Seguridad visual</p>
+
+                    <a href="https://wa.me/573103486605"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
+                        Contactar
+                    </a>
+
+                </div>
+
+
+                <!-- TORNILLERÍA -->
+
+                <div class="producto-card"
+                     data-nombre="tornilleria industrial"
+                     data-categoria="tornilleria">
+
+                    <img src="img/productos/tornilleria.jpg"
+                         alt="Tornillería industrial">
+
+                    <h3>Tornillería industrial</h3>
+
+                    <p>Fijación y montaje</p>
+
+                    <a href="https://wa.me/573103486605"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
+                        Contactar
+                    </a>
+
+                </div>
+
+
+                <!-- CARETAS -->
+
+                <div class="producto-card"
+                     data-nombre="caretas de seguridad"
+                     data-categoria="epp">
+
+                    <img src="img/productos/caretas.jpg"
+                         alt="Caretas de seguridad">
+
+                    <h3>Caretas de seguridad</h3>
+
+                    <p>Protección facial</p>
+
+                    <a href="https://wa.me/573103486605"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
+                        Contactar
+                    </a>
+
+                </div>
+
+
+                <!-- CASCO -->
+
+                <div class="producto-card"
+                     data-nombre="casco de seguridad"
+                     data-categoria="epp">
+
+                    <img src="img/productos/casco.jpg"
+                         alt="Casco de seguridad">
+
+                    <h3>Casco de seguridad</h3>
+
+                    <p>Protección industrial</p>
+
+                    <a href="https://wa.me/573103486605"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
+                        Contactar
+                    </a>
+
+                </div>
+
+
+                <!-- INTERRUPTORES -->
+
+                <div class="producto-card"
+                     data-nombre="interruptores electricos"
                      data-categoria="electrico">
 
-                    <img src="img/productos/interruptores.jpg" alt="Interruptores">
+                    <img src="img/productos/interruptores.jpg"
+                         alt="Interruptores eléctricos">
 
                     <h3>Interruptores eléctricos</h3>
 
                     <p>Material eléctrico</p>
 
                     <a href="https://wa.me/573103486605"
-                       target="_blank">
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
                         Contactar
                     </a>
 
                 </div>
 
-                <!-- PRODUCTO -->
+
+                <!-- CABLES -->
 
                 <div class="producto-card"
-                     data-nombre="cables"
+                     data-nombre="cables electricos"
                      data-categoria="electrico">
 
-                    <img src="img/productos/cables.jpg" alt="Cables">
+                    <img src="img/productos/cables.jpg"
+                         alt="Cables eléctricos">
 
                     <h3>Cables eléctricos</h3>
 
                     <p>Instalación industrial</p>
 
                     <a href="https://wa.me/573103486605"
-                       target="_blank">
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
                         Contactar
                     </a>
 
                 </div>
 
-                <!-- PRODUCTO -->
+
+                <!-- GAFAS -->
 
                 <div class="producto-card"
-                     data-nombre="gafas"
+                     data-nombre="gafas de seguridad"
                      data-categoria="epp">
 
-                    <img src="img/productos/gafas.jpg" alt="Gafas">
-
-                
+                    <img src="img/productos/gafas.jpg"
+                         alt="Gafas de seguridad">
 
                     <h3>Gafas de seguridad</h3>
 
-<p>Protección visual</p>
+                    <p>Protección visual</p>
 
                     <a href="https://wa.me/573103486605"
-                       target="_blank">
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
                         Contactar
                     </a>
 
                 </div>
 
-                <!-- PRODUCTO -->
+
+                <!-- PROTECCIÓN AUDITIVA -->
 
                 <div class="producto-card"
-                     data-nombre="tapaoidos"
+                     data-nombre="proteccion auditiva"
                      data-categoria="epp">
 
-                    <img src="img/productos/tapaoidos.jpg" alt="Tapaoídos">
-
-                    
+                    <img src="img/productos/tapaoidos.jpg"
+                         alt="Protección auditiva">
 
                     <h3>Protección auditiva</h3>
 
-<p>Reducción de ruido</p>
+                    <p>Reducción de ruido</p>
 
                     <a href="https://wa.me/573103486605"
-                       target="_blank">
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
                         Contactar
                     </a>
-                    </div>
 
-                    <!-- PRODUCTO -->
+                </div>
 
-<div class="producto-card"
-     data-nombre="iluminacion"
-     data-categoria="electrico">
 
-    <img src="img/productos/iluminacion.jpg" alt="Iluminación">
+                <!-- ILUMINACIÓN -->
 
-    <h3>Iluminación LED</h3>
+                <div class="producto-card"
+                     data-nombre="iluminacion led"
+                     data-categoria="electrico">
 
-    <p>Paneles y luminarias</p>
+                    <img src="img/productos/iluminacion.jpg"
+                         alt="Iluminación LED">
 
-    <a href="https://wa.me/573103486605"
-       target="_blank"
-       class="btn-contactar">
-       Contactar
-    </a>
-    </div>
+                    <h3>Iluminación LED</h3>
 
-    <!-- BOTAS -->
+                    <p>Paneles y luminarias</p>
 
-<div class="producto-card">
+                    <a href="https://wa.me/573103486605"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
+                        Contactar
+                    </a>
 
-    <img src="img/productos/botas.jpg">
+                </div>
 
-    <h3>Botas de seguridad</h3>
 
-    <p>Protección industrial</p>
+                <!-- BOTAS -->
 
-    <a href="https://wa.me/573103486605"
-    target="_blank"
-    class="btn-contactar">
+                <div class="producto-card"
+                     data-nombre="botas de seguridad"
+                     data-categoria="epp">
 
-    Contactar
+                    <img src="img/productos/botas.jpg"
+                         alt="Botas de seguridad">
 
-    </a>
+                    <h3>Botas de seguridad</h3>
 
-</div>
+                    <p>Protección industrial</p>
 
-<!-- CHALECOS -->
+                    <a href="https://wa.me/573103486605"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
+                        Contactar
+                    </a>
 
-<div class="producto-card">
+                </div>
 
-    <img src="img/productos/chalecos.jpg">
 
-    <h3>Chalecos reflectivos</h3>
+                <!-- CHALECOS -->
 
-    <p>Alta visibilidad</p>
+                <div class="producto-card"
+                     data-nombre="chalecos reflectivos"
+                     data-categoria="epp">
 
-    <a href="https://wa.me/573103486605"
-    target="_blank"
-    class="btn-contactar">
+                    <img src="img/productos/chalecos.jpg"
+                         alt="Chalecos reflectivos">
 
-    Contactar
+                    <h3>Chalecos reflectivos</h3>
 
-    </a>
+                    <p>Alta visibilidad</p>
 
-</div>
+                    <a href="https://wa.me/573103486605"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
+                        Contactar
+                    </a>
 
-<!-- GUANTES -->
+                </div>
 
-<div class="producto-card">
 
-    <img src="img/productos/guantes.jpg">
+                <!-- GUANTES -->
 
-    <h3>Guantes industriales</h3>
+                <div class="producto-card"
+                     data-nombre="guantes industriales"
+                     data-categoria="epp">
 
-    <p>Protección para manos</p>
+                    <img src="img/productos/guantes.jpg"
+                         alt="Guantes industriales">
 
-    <a href="https://wa.me/573103486605"
-    target="_blank"
-    class="btn-contactar">
+                    <h3>Guantes industriales</h3>
 
-    Contactar
+                    <p>Protección para manos</p>
 
-    </a>
+                    <a href="https://wa.me/573103486605"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
+                        Contactar
+                    </a>
 
-</div>
+                </div>
 
-<!-- OVEROLES -->
 
-<div class="producto-card">
+                <!-- OVEROLES -->
 
-    <img src="img/productos/overoles.jpg">
+                <div class="producto-card"
+                     data-nombre="overoles industriales"
+                     data-categoria="epp">
 
-    <h3>Overoles industriales</h3>
+                    <img src="img/productos/overoles.jpg"
+                         alt="Overoles industriales">
 
-    <p>Protección corporal</p>
+                    <h3>Overoles industriales</h3>
 
-    <a href="https://wa.me/573103486605"
-    target="_blank"
-    class="btn-contactar">
+                    <p>Protección corporal</p>
 
-    Contactar
+                    <a href="https://wa.me/573103486605"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-contactar">
+                        Contactar
+                    </a>
 
-    </a>
-    </div>
-
-</div>
-    </div>
+                </div>
 
             </div>
 
         </div>
 
     </section>
- <footer class="footer">
 
-    <!-- LOGO -->
 
-    <div class="footer-box">
+    <!-- PIE DE PÁGINA -->
 
-        <div class="logo-footer">
+    <footer class="footer">
 
-            <h2>boxi</h2>
-            <span>EPP</span>
+        <!-- LOGO -->
 
-        </div>
+        <div class="footer-box">
 
-        <p>
-            Tu aliado confiable
-            en soluciones industriales.
-        </p>
+            <div class="logo-footer">
+                <h2>boxi</h2>
+                <span>EPP</span>
+            </div>
 
-    </div>
-
-    <!-- CONTACTO -->
-
-    <div class="footer-box">
-
-        <h3>CONTACTO</h3>
-
-        <a
-        href="https://www.google.com/maps/search/?api=1&query=BOXI+FERRETERIA+Cl+7+10+58+Madrid+Cundinamarca"
-        target="_blank"
-        class="ubicacion-link">
-
-        📍 BOXI FERRETERIA,
-        Cl. 7 #10 58,
-        Madrid, Cundinamarca
-
-        </a>
-
-        <p>
-            <i class="fa-solid fa-phone"></i>
-            310 348 6605
-        </p>
-
-        <p>
-
-            <a href="mailto:boxicontactenos@gmail.com"
-            class="correo-link">
-
-            ✉️ boxicontactenos@gmail.com
-
-            </a>
-
-        </p>
-
-        <p>
-
-            <i class="fa-solid fa-clock"></i>
-            Lunes - Sábado:
-            7:00 a.m - 5:30 p.m
-
-        </p>
-
-    </div>
-
-    <!-- REDES -->
-
-    <div class="footer-box">
-
-        <h3>SÍGUENOS</h3>
-
-        <div class="redes">
-
-            <a href="https://www.instagram.com/boxiferreteria"
-            target="_blank">
-
-                <i class="fa-brands fa-instagram"></i>
-                Instagram
-
-            </a>
-
-            <a href="https://www.facebook.com/toolboxferreteria.co"
-            target="_blank">
-
-                <i class="fa-brands fa-facebook"></i>
-                Facebook
-
-            </a>
+            <p>
+                Tu aliado confiable
+                en soluciones industriales.
+            </p>
 
         </div>
 
-    </div>
 
-    <link rel="stylesheet" href="style.css">
+        <!-- CONTACTO -->
 
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <div class="footer-box">
 
-</footer>
+            <h3>CONTACTO</h3>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=BOXI+FERRETERIA+Cl+7+10+58+Madrid+Cundinamarca"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="ubicacion-link">
+
+                📍 BOXI FERRETERIA,
+                Cl. 7 #10 58,
+                Madrid, Cundinamarca
+
+            </a>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                310 348 6605
+            </p>
+
+            <p>
+                <a href="mailto:boxicontactenos@gmail.com"
+                   class="correo-link">
+                    ✉️ boxicontactenos@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <i class="fa-solid fa-clock"></i>
+                Lunes - Sábado:
+                7:00 a.m - 5:30 p.m
+            </p>
+
+        </div>
+
+
+        <!-- REDES SOCIALES -->
+
+        <div class="footer-box">
+
+            <h3>SÍGUENOS</h3>
+
+            <div class="redes">
+
+                <a href="https://www.instagram.com/boxiferreteria"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fa-brands fa-instagram"></i>
+                    Instagram
+                </a>
+
+                <a href="https://www.facebook.com/toolboxferreteria.co"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fa-brands fa-facebook"></i>
+                    Facebook
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- WHATSAPP FLOTANTE -->
+
+    <a href="https://wa.me/573103486605"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="whatsapp-float">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- ARCHIVO JAVASCRIPT -->
 
     <script src="script.js"></script>
 
+
+    <!-- MENÚ RESPONSIVE -->
+
     <script>
 
-const toggle = document.querySelector(".menu-toggle");
-const menu = document.querySelector(".menu");
+        const toggle = document.querySelector(".menu-toggle");
+        const menu = document.querySelector(".menu");
 
-toggle.addEventListener("click", () => {
+        if (toggle && menu) {
 
-    menu.classList.toggle("active");
+            toggle.addEventListener("click", () => {
+                menu.classList.toggle("active");
+            });
 
-});
+        }
 
-</script>
+    </script>
 
 </body>
-
-<!-- WHATSAPP FLOTANTE -->
-
-<a href="https://wa.me/573103486605"
-target="_blank"
-class="whatsapp-float">
-
-    <i class="fa-brands fa-whatsapp"></i>
-
-</a>
-
 </html>
-

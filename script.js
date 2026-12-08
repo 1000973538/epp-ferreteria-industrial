@@ -1,79 +1,85 @@
-/* BUSCADOR */
 
+/* ===================================== */
+/* BUSCADOR Y FILTROS DEL CATÁLOGO       */
+/* ===================================== */
+
+// Obtener el campo de búsqueda.
 const buscador = document.getElementById("buscador");
 
-if(buscador){
+// Obtener los filtros de categorías.
+const filtros = document.querySelectorAll(".filtro");
 
-    buscador.addEventListener("keyup", function(){
+// Obtener todas las tarjetas de productos.
+const productos = document.querySelectorAll(".producto-card");
 
-        const texto = buscador.value.toLowerCase();
+// Categoría seleccionada inicialmente.
+let categoriaSeleccionada = "todos";
 
-        const productos = document.querySelectorAll(".producto-card");
+// Función para aplicar búsqueda y filtros simultáneamente.
+function aplicarFiltros() {
 
-        productos.forEach(producto => {
+    // Obtener el texto ingresado.
+    const texto = buscador
+        ? buscador.value.trim().toLowerCase()
+        : "";
 
-            const nombre = producto.dataset.nombre;
+    // Recorrer todas las tarjetas.
+    productos.forEach(producto => {
 
-            // Comprobar si el nombre del producto contiene el texto ingresado 
-            if(nombre.includes(texto)){
+        // Obtener nombre del producto.
+        const nombre = (
+            producto.dataset.nombre ||
+            producto.querySelector("h3")?.textContent ||
+            ""
+        ).trim().toLowerCase();
 
-                //Mostrar la tarjeta cuando coincide con la búsqueda.
-                producto.style.display = "block";
+        // Obtener categoría del producto.
+        const categoria = (
+            producto.dataset.categoria || ""
+        ).trim().toLowerCase();
 
-            }else{
+        // Verificar coincidencia con la búsqueda.
+        const coincideBusqueda = nombre.includes(texto);
 
-                // Ocultar la tarjeta cuando no coincide con la búsqueda.
-                producto.style.display = "none";
+        // Verificar coincidencia con la categoría.
+        const coincideCategoria =
+            categoriaSeleccionada === "todos" ||
+            categoria === categoriaSeleccionada;
 
-            }
-
-        });
+        // Mostrar u ocultar según ambas condiciones.
+        producto.style.display =
+            coincideBusqueda && coincideCategoria
+                ? ""
+                : "none";
 
     });
 
 }
 
-    /* ========================= */
-    /* FILTROS PRODUCTOS */
-    /* ========================= */
+// Detectar cambios en el buscador.
+if (buscador) {
+    buscador.addEventListener("input", aplicarFiltros);
+}
 
-    // Obtener todos los elementos que funcionan como filtros de categorías.
-    const filtros = document.querySelectorAll(".filtro");
+// Detectar selección de categorías.
+filtros.forEach(filtro => {
 
-    // Recorrer cada filtro para asignarle un evento de clic.
-    filtros.forEach(filtro => {
+    filtro.addEventListener("click", function(e) {
 
-        // Detectar cuando el usuario selecciona una categoría.
-        filtro.addEventListener("click", function(e){
+        e.preventDefault();
 
-            // Evitar el comportamiento predeterminado del enlace.
-            e.preventDefault();
+        // Guardar categoría seleccionada.
+        categoriaSeleccionada = (
+            filtro.dataset.filtro || "todos"
+        ).trim().toLowerCase();
 
-            // Obtener la categoría asociada al filtro seleccionado. 
-            const categoria = filtro.dataset.filtro;
-
-            // Obtener todas las tarjetas de productos disponibles.
-            const productos = document.querySelectorAll(".producto-card");
-
-            // Recorrer los productos para comparar sus categorías.
-            productos.forEach(producto => {
-
-                // Comprobar si el producto pertenece a la categoría seleccionada.
-                if(producto.dataset.categoria === categoria){
-
-                    // Mostrar el producto cuando coincide con el filtro.
-                    producto.style.display = "block";
-
-                }else{
-
-                    // Ocultar el producto cuando pertenece a otra categoría.
-                    producto.style.display = "none";
-
-                }
-
-            });
-
-        });
+        // Aplicar búsqueda y categoría.
+        aplicarFiltros();
 
     });
+
+});
+
+// Mostrar todos los productos al cargar.
+aplicarFiltros();
 
